@@ -182,7 +182,7 @@ footer {
   #tema { font-size: 2.1rem; }
   #columnas { flex-basis: 100%; order: 3; }
   #columnas nav div { flex: 1 1 45%;  border-bottom: 1px solid var(--dorado); }
-  #columnas nav a.linkeados {border-right: 2px solid var(--dorado);}
+#columnas nav div:last-child { border-right: none; }
   .imagen { width: 72px; height: 72px; }
   .texto { font-size: 1rem; }
   .titulos h1, h1.titulos { font-size: 1.8rem; }
