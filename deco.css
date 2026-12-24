@@ -102,7 +102,7 @@ header {
   text-decoration: none;
   border-bottom: 3px solid transparent;
   transition: color 0.2s, border-color 0.2s;
-  flex: 1;
+  flex: 1 1;
 }
 
 #columnas nav a.linkeado:hover,
